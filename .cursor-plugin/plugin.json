@@ -1,0 +1,23 @@
+{
+  "name": "sticky",
+  "description": "Audit or design apps for daily-return engagement with a 6-step habit framework and a responsible-design check.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Chandra Teja Vemulapalli",
+    "url": "https://github.com/VEMUC002"
+  },
+  "homepage": "https://github.com/VEMUC002/sticky",
+  "repository": "https://github.com/VEMUC002/sticky",
+  "license": "MIT",
+  "keywords": [
+    "retention",
+    "engagement",
+    "habit-loop",
+    "product-design",
+    "onboarding",
+    "mobile",
+    "flutter",
+    "agent-skills",
+    "cursor"
+  ]
+}
